@@ -1,0 +1,11 @@
+// apenas importações nesse arquivo
+@use "vars" as *;
+//Estrutura absoluta
+@use "global";
+@use "header";
+// todo arquivo criado fica entre header e sidebar
+@use "home";
+@use "login_cadastro";
+// --------------------
+@use "sidebar";
+@use "footer";

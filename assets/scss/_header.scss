@@ -1,0 +1,112 @@
+// Desktop
+
+header {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+
+  .header-font {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    
+      li {
+      a {
+        color: white;
+      }
+    }
+    
+    :hover{
+        color: #d78cff;
+    }
+  }
+  .mobile-menu-top {
+    display: none;
+  }
+  .logo-mobile {
+    display: none;
+  }
+  .nav-desktop {
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+    justify-content: space-around;
+    .logo-desktop {
+      img {
+        width: 100px;
+      }
+    }
+    .nav-links {
+      display: flex;
+      flex-direction: row;
+      li {
+        margin-left: 40px;
+      }
+    }
+    .div-login-user {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .profile-img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+      }
+    }
+  }
+}
+// Tablets e Ipads
+@media (max-width: 800px) {
+  header {
+    .nav-desktop {
+      justify-content: space-between;
+      .logo-desktop {
+        img {
+          width: 70px;
+        }
+      }
+      .nav-links {
+        li {
+          margin-left: 20px;
+        }
+      }
+
+      .div-login-user {
+        .profile-img {
+          width: 40px;
+          height: 40px;
+        }
+      }
+    }
+  }
+}
+
+// Mobile
+@media (max-width: 550px) {
+  header {
+    .mobile-menu-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      color: var(--roxo);
+      font-size: 25px;
+    }
+    .logo-mobile {
+      display: inline;
+      img {
+        width: 60px;
+        height: auto;
+      }
+    }
+    .nav-desktop {
+      display: none;
+    }
+  }
+}
